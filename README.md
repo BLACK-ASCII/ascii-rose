@@ -21,7 +21,7 @@ A Rose made with Python ASCII art and animation.
 Make sure Python is installed.
 
 ```bash
-python anime-boy.py
+python ascii-rose.py
 ```
 📦 Source Code
 
